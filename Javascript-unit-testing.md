@@ -2,7 +2,7 @@ There are some differents tools or frameworks for implementing unit testing on c
 
 We will see the two options most frequently used:
 * Jasmine: [jasmine.github.io](http://jasmine.github.io/)
-* Mocha: [visionmedia.github.io/mocha/](http://visionmedia.github.io/mocha/)
+* Mocha: [mochajs.org](http://mochajs.org)
 
 First, switching between both options is relatively easy. The basic **describe** and **it** BDD pattern is identical. You will need to change how you do your assertions and switch to a different interface for asynchronous tests. 
 
