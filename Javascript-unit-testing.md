@@ -1,7 +1,7 @@
 There are some differents tools or frameworks for implementing unit testing on client side.
 
 We will see the two options most frequently used:
-* Jasmine: [pivotal.github.io/jasmine/](http://pivotal.github.io/jasmine/)
+* Jasmine: [jasmine.github.io](http://jasmine.github.io/)
 * Mocha: [visionmedia.github.io/mocha/](http://visionmedia.github.io/mocha/)
 
 First, switching between both options is relatively easy. The basic **describe** and **it** BDD pattern is identical. You will need to change how you do your assertions and switch to a different interface for asynchronous tests. 
